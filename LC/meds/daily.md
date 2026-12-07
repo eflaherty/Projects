@@ -10,6 +10,7 @@ Category key: 🔴 MCAS/histamine 🟢 Gut health 🔵 Hashimoto's 🟣 Hormone 
 
 * Seeking Health S. boulardii 🟢 — once a day, with food
 * NOW Sports Creatine Monohydrate powder 🔵🟠 — 5 g (about 1½ level teaspoons) daily with plenty of fluids. No other ingredients
+* Zyrtec 🔴 - 1 tablet, 10 mg cetirizine H1 blocker
 * The Quercetin (The Art of Being Well, Dr. Will Cole) 🔴 — 2 capsules with food. Vitamin C 200 mg, quercetin phospholipid 250 mg, nettle extract 200 mg, NAC 100 mg
 * NasalCrom (cromolyn sodium nasal spray) 🔴 — 1 spray in each nostril; label directions are 3–4 times a day
 
