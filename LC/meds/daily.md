@@ -18,7 +18,6 @@ Category key: 🔴 MCAS/histamine 🟢 Gut health 🔵 Hashimoto's 🟣 Hormone 
 
 * Sublingual B12 🔵 — flexible; avoid taking too late
 * LDN (Rx) 🔵🟠 — 3 - 5 pm every other day; consider MWF next if needed
-* Pepcid (famotidine) 🔴🟠 — H2 blocker
 
 ## Afternoon — Away From Food
 
