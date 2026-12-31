@@ -20,8 +20,8 @@ Category key: 🔴 MCAS/histamine 🟢 Gut health 🔵 Hashimoto's 🟣 Hormone 
 
 ## Afternoon — Away From Food
 
-* Ortho Molecular Products Ortho Biotic Powder 🟢🔴 — 1 scoop daily with water. Current probiotic; tolerated well. Replaces Seeking Health ProBiota HistaminX and standalone Seeking Health S. boulardii.
-
+* Ortho Molecular Products Ortho Biotic Powder 🟢🔴 — 1 scoop daily with water
+  
 ## Evening
 
 * Nutricost Zinc Carnosine (86 mg, 18 mg elemental zinc) 🟢 — keep at least 4 hours from Armour Thyroid.
