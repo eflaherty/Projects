@@ -11,8 +11,8 @@ Category key: 🔴 MCAS/histamine 🟢 Gut health 🔵 Hashimoto's 🟣 Hormone 
 * NOW Sports Creatine Monohydrate powder 🔵🟠 — 5 g (about 1½ level teaspoons) daily with plenty of fluids. No other ingredients.
 * The Quercetin (The Art of Being Well, Dr. Will Cole) 🔴 — 2 capsules with food. Vitamin C 200 mg, quercetin phospholipid 250 mg, nettle extract 200 mg, NAC 100 mg.
 * Zyrtec 🔴 - one tablet a day
-* Budesonide nasal spray 🔴 — 1 spray in each nostril. Started December 31, 2026; using for nasal congestion, possible sinus infection, and allergy-related symptoms. Follow prescriber's directions.
-
+* Budesonide nasal spray 🔴 — 1 spray in each nostril
+  
 ## Afternoon
 
 * Sublingual B12 🔵 — flexible; avoid taking too late.
